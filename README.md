@@ -337,6 +337,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Financial data and cryptocurrency information services.
 
+- <img src="https://gitbank.io/favicon.ico" alt="Gitbank" height="14"/> [Gitbank](https://github.com/gitbankio/mcp) - On-chain vault management for Web3 teams on Base L2. Read vault balances (USDC + WETH), transaction history, and bounty status. Queue deposits, withdrawals, swaps, and bounty assignments. Every write requires a signed GitHub comment. Soul-bound vault anchored to permanent GitHub user ID. MCP endpoint: https://gitbank.io/api/mcp
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
